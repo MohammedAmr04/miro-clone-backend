@@ -1,0 +1,6 @@
+@trydraze_HostAddress = http://localhost:5217
+
+GET {{trydraze_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

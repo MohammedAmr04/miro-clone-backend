@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "trydraze", "trydraze.csproj", "{CF4FF21F-650F-4018-AA69-17B68F95F344}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF4FF21F-650F-4018-AA69-17B68F95F344}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF4FF21F-650F-4018-AA69-17B68F95F344}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF4FF21F-650F-4018-AA69-17B68F95F344}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF4FF21F-650F-4018-AA69-17B68F95F344}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C4CA3E86-563D-46D5-9967-A7BBFFB98437}
+	EndGlobalSection
+EndGlobal
